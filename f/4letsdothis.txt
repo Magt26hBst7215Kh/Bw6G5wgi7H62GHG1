@@ -1,1 +1,2 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0Lm1lOi8vTW9yeU1vZ2hhZGRhbQ@MoryMoghaddam.v2ray:1#%E2%9A%A0%EF%B8%8F%20%D9%82%D8%A8%D9%84%20%D8%A7%D8%B2%20%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%8C%20%D8%B3%D8%A7%D8%A8%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C%20%DA%A9%D9%86%DB%8C%D8%AF
+aether://?protocol=masque&scan=balanced&ip=v4&transport=h2&psiphon=only&psiphon_mode=auto#%F0%9F%8C%90%E2%9C%8F%EF%B8%8F%20Psiphon%20%F0%9F%9A%80
