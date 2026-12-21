@@ -1,3 +1,4 @@
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvYnFTQWpCVTh2azhmcUZC@c4.xorand.link:443?#%E2%9D%8C%D8%A8%D9%87%20%D8%A7%DB%8C%D9%86%20%D9%85%D8%AA%D8%B5%D9%84%20%D9%86%D8%B4%D9%88%DB%8C%D8%AF%E2%9D%8C
 aether://?protocol=wg&scan=balanced&ip=v4#%F0%9F%87%AE%F0%9F%87%B7%20WireGuard%20%F0%9F%9A%80
 aether://?protocol=gool&scan=balanced&ip=v4#%F0%9F%87%AE%F0%9F%87%B7%20WiW%20%F0%9F%90%8C
 aether://?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.chess.com#%F0%9F%87%AE%F0%9F%87%B7%20MASQUE%20-%20H2%20%F0%9F%9A%80
